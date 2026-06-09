@@ -16,3 +16,8 @@ Registrar meus estudos e projetos durante a transição de carreira.
 
 ### E-commerce Sapataria
 Projeto em desenvolvimento.
+
+## 🛠️ Ferramentas utilizadas
+- **Editor:** VS Code  -  Cursor 
+- **Controle de Versão:** Git & GitHub
+- **Produtividade:** Inteligência Artificial (Auxílio em documentação e revisão de código)
